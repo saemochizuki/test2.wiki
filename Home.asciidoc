@@ -1,4 +1,4 @@
-``<table class="tg">
+<table class="tg">
   <tr>
     <th class="tg-fkdq" colspan="7">リリースカレンダー</th>
   </tr>
